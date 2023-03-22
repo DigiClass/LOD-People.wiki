@@ -3,6 +3,7 @@
 Some working documents and other materials.
 
 * [Activity charter](LOD-People-Charter) (in progress)
+* [Discussion group](https://groups.google.com/g/ancient-people)
 
 ### Chairs
 
