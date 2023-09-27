@@ -29,7 +29,7 @@ The Activity will also arrange more intensive activities as part of Linked Pasts
 The principal participants in this activity will be academics and heritage professionals who work with data on historical persons in a digital or quantitative context. Many existing projects will also contribute to activity priorities as part of their ongoing research, as resources permit. Projects and communities that we are most eager to engage with include:
 
 * SNAP:DRGN
-Connecting Late Antiquities
+* Connecting Late Antiquities
 * Trismegistos
 * Lexicon of Greek Personal Names
 * Prosopography of the Byzantine World
@@ -43,11 +43,11 @@ Connecting Late Antiquities
 
 This activity will involve liaison and collaboration with many of the PN activities, in particular:
 
-* **Annotation**: As with Pelagios itself, a key motivation for most person LOD projects is the development of a virtual authority of historical people for annotation of primary and secondary sources. Preliminary work on a person-annotation fork of the Recogito tool was started several years ago (see https://github.com/DigiClass/ProsopoCogito), and discussions for taking this forward would be valuable.
-* **Gazetteers**: The importance of shared formats and lessons between place datasets and person datasets will be key to the development of interchange recommendations. As mentioned above, person data inevitably includes place references.
-* **Registry**: Prosopographies and other person datasets are arguably even more decentralised and in need of federation than gazetteers, so registry services will be absolutely essential to the success of work in this activity.
-* **Time**: Date (in its various forms) represents one of key disambiguations for all person data. Conversely, people and prosopographical sources are often key to identifying time periods, dating events, relationships, and even political identities of place,
-* **Visualisation**: A complex and challenging research question will be how to visualise person data, both spatially and otherwise. New axes of visualisation may need to be explored, such as networks and network analysis, genealogies and other relationship types, or graphing and tabulating person characteristics.
+* [Annotation](https://pelagios.org/activities/annotation/): As with Pelagios itself, a key motivation for most person LOD projects is the development of a virtual authority of historical people for annotation of primary and secondary sources. Preliminary work on a person-annotation fork of the Recogito tool was started several years ago (see https://github.com/DigiClass/ProsopoCogito), and discussions for taking this forward would be valuable.
+* [Gazetteers](https://pelagios.org/activities/gazetteers/): The importance of shared formats and lessons between place datasets and person datasets will be key to the development of interchange recommendations. As mentioned above, person data inevitably includes place references.
+* [Registry](https://pelagios.org/activities/registry/): Prosopographies and other person datasets are arguably even more decentralised and in need of federation than gazetteers, so registry services will be absolutely essential to the success of work in this activity.
+* [Time](https://pelagios.org/activities/time/): Date (in its various forms) represents one of key disambiguations for all person data. Conversely, people and prosopographical sources are often key to identifying time periods, dating events, relationships, and even political identities of place,
+* [Visualisation](https://pelagios.org/activities/visualisation/): A complex and challenging research question will be how to visualise person data, both spatially and otherwise. New axes of visualisation may need to be explored, such as networks and network analysis, genealogies and other relationship types, or graphing and tabulating person characteristics.
 
 ## Communication
 
