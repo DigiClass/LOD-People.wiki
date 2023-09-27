@@ -1,6 +1,6 @@
 ## LOD People Activity
 
-Some working documents and other materials.
+### Working documents and fora
 
 * [Activity charter](LOD-People-Charter) (in progress)
 * [Discussion group](https://groups.google.com/g/ancient-people)
@@ -9,6 +9,10 @@ Some working documents and other materials.
 
 * Gabriel Bodard
 * Jun Ogawa
+
+#### Other participants
+
+* [Authors and participants](Authors-and-participants)
 
 ### Related organisations and activities
 
