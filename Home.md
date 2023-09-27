@@ -10,7 +10,7 @@
 * Gabriel Bodard
 * Jun Ogawa
 
-#### Other participants
+**Other participants**
 
 * [Authors and participants](Authors-and-participants)
 
