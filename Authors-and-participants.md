@@ -1,4 +1,4 @@
-Participants and co-authors of the LOD-People Activity and its documents, recommendations and code.
+Participants and co-authors of the **LOD-People Activity** and its documents, recommendations and code.
 
 (Please add your name and affiliation here if you would like to be acknowledged as a contributor to the activity's outputs.)
 
