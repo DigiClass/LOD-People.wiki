@@ -28,16 +28,17 @@ The Activity will also arrange more intensive activities as part of Linked Pasts
 
 The principal participants in this activity will be academics and heritage professionals who work with data on historical persons in a digital or quantitative context. Many existing projects will also contribute to activity priorities as part of their ongoing research, as resources permit. Projects and communities that we are most eager to engage with include:
 
-* SNAP:DRGN
-* Connecting Late Antiquities
-* Trismegistos
-* Lexicon of Greek Personal Names
-* Prosopography of the Byzantine World
-* MANTO
-* Chinese Biographical Database Project
-* Historical Network Research Community
-* ToposText
-* Wikidata
+* [SNAP:DRGN](https://github.com/SNAP-DRGN/Cookbook/wiki)
+* [Connecting Late Antiquities](https://wiki.digitalclassicist.org/Connecting_Late_Antiquities)
+* [Trismegistos](https://www.trismegistos.org/)
+* [Lexicon of Greek Personal Names](https://www.lgpn.ox.ac.uk/)
+* [Prosopography of the Byzantine World](https://pbw2016.kdl.kcl.ac.uk/)
+* [MANTO]()
+* [Chinese Biographical Database Project]()
+* [Historical Network Research Community]()
+* [ToposText]()
+* [Wikidata]()
+* [ORCID]()
 
 ## Dependencies & Liaisons
 
