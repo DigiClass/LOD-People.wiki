@@ -2,7 +2,7 @@
 
 ### Working documents and fora
 
-* [Activity charter](LOD-People-Charter) (in progress)
+* [Activity charter](LOD-People-Charter)
 * [Discussion group](https://groups.google.com/g/ancient-people)
 
 ### Chairs
