@@ -56,7 +56,7 @@ The primary venue for communication of this activity will be the “Ancient Peop
 
 Reports, agendas and other documents and data will be shared via the LOD People wiki and repository: https://github.com/DigiClass/LOD-People/wiki
 
-Periodic reports and requests for feedback will also be disseminated via the PN channels and meetings, at LP symposia, and other real-time events or conferences.
+Periodic reports and requests for feedback will also be disseminated via the PN channels and meetings, at [LP symposia](https://linkedpasts.hcommons.org/), and other real-time events or conferences.
 
 Occasional stable recommendations will be issued and disseminated more widely, perhaps via external sites such as Zenodo or institutional repos, which can assign a DOI. More formal authored publications are also possible eventually, but not currently planned.
 
@@ -67,3 +67,5 @@ There should be no financial implications of this activity in the near term; all
 ## Legal & Ethical Considerations
 
 All work directly produced by or in association with this activity, whether recommendations, documentation or software, will be released under open licenses and as Linked Open Data. Many other tools and data involved are licensed by individual projects and therefore decentralised; the activity will respect licensing rules and authorship attribution of all such collaborative and shared work.
+
+This activity will focus almost entirely on datasets of (and data fields relating to) historical persons. We caution anyone working with data on living or recently living persons to further consider the ethical and legal implications of collecting and sharing this data (privacy, data protection, freedom of information, reputation, right to removal, etc.). This would include open access data such as Wikidata records relating to living people.
