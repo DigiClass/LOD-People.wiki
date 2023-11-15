@@ -4,6 +4,7 @@
 
 * [Activity charter](LOD-People-Charter)
 * [Discussion group](https://groups.google.com/g/ancient-people)
+* [LP9 Activity programme](LP9-Activity)
 
 ### Chairs
 
