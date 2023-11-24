@@ -18,4 +18,5 @@
 ### Related organisations and activities
 
 * [Pelagios Network](https://pelagios.org)
+   * [LOD People Activity](https://pelagios.org/activities/people/)
 * [Standards for Networking Ancient Person-data](https://github.com/SNAP-DRGN/Cookbook/wiki)
