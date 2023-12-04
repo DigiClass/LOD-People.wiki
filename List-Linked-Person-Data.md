@@ -24,3 +24,4 @@ A preliminary, unsorted list compiled by the participants of LP8 in York, 2022 a
 * Coptic Scriptorium (https://copticscriptorium.org/)
 * PATHS (https://atlas.paths-erc.eu/)
 * RELEVEN https://releven.univie.ac.at/
+* Dariah Analyzing and linking biographical data https://www.dariah.eu/activities/working-groups/analyzing-and-linking-biographical-data-2/
