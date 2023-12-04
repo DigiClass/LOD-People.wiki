@@ -6,6 +6,10 @@
 * [Discussion group](https://groups.google.com/g/ancient-people)
 * [LP9 Activity programme](LP9-Activity)
 
+#### Lists of projects and tools
+
+* [List of Linked Person Data projects](List-Linked-Person-Data)
+
 ### Chairs
 
 * Gabriel Bodard
