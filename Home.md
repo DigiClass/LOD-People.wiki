@@ -9,6 +9,7 @@
 #### Lists of projects and tools
 
 * [List of Linked Person Data projects](List-Linked-Person-Data)
+* [List of Linked Prosopographical Standards](Linked-Prosopographical-Standards)
 
 ### Chairs
 
