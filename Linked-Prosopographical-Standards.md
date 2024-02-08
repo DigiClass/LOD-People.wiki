@@ -9,5 +9,5 @@ Others have proposed using:
 
 * [Wikidata Ontology](https://www.wikidata.org/wiki/Wikidata:WikiProject_Ontology)
 * [CIDOC-CRM](https://www.cidoc-crm.org/node/202)
-
+* [Named Entity Relationship Vetting Environment](https://nerve.lincsproject.ca/) (part of LINCS)
 
