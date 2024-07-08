@@ -10,6 +10,7 @@
 
 * [List of Linked Person Data projects](List-Linked-Person-Data)
 * [List of Linked Prosopographical Standards](Linked-Prosopographical-Standards)
+* [Sample person-data from various projects](https://github.com/DigiClass/LOD-People/tree/main/sample-data)
 
 ### Chairs
 
