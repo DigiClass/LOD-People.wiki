@@ -12,7 +12,6 @@ A preliminary, unsorted list compiled by the participants of LP8 in York, 2022 a
 * Romans one by one (http://romans1by1.com/)
 * Persons and Names of the Middle Kingdom: https://pnm.uni-mainz.de/people / https://pnm.uni-mainz.de/sparql 
 * Digital Prosopography of the Roman Republic (https://romanrepublic.ac.uk/about/)
-* Factoid Prosopography Ontology (https://www.kcl.ac.uk/factoid-prosopography/ontology)
 * Chinese Text Project (https://ctext.org/)
 * CBDB (China Biographical Database Project, https://projects.iq.harvard.edu/cbdb/home)
 * JBDB (Japan Biographical Database, https://jbdb.jp/)
