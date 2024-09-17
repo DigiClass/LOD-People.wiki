@@ -4,6 +4,7 @@ Proposed standards for linked person data known to us:
 * [International Prosopographical Interchange Framework](https://github.com/GVogeler/prosopogrAPhI/)
 * [Factoid Prosopography Ontology](https://www.kcl.ac.uk/factoid-prosopography/ontology)
 * [PNM Ontology](https://pnm.uni-mainz.de/ontology/)
+* [PiCo](https://personsincontext.org/) (Persons in Context)
 
 
 Others have proposed using:
