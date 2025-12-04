@@ -51,4 +51,36 @@
 
 ## LP11 meetings, December 1st-4th 2025
 
-* tba
+Comparison of **Aeschylus** record between two RDF datasets ([IDREF](https://github.com/DigiClass/LOD-People/blob/main/sample-data/IdRef/086453033.rdf)) and ([GND](https://github.com/DigiClass/LOD-People/blob/main/sample-data/GND/118500856.rdf)) with [Wikidata](https://www.wikidata.org/wiki/Q40939) record:
+
+| IDREF                                       | GND                                    | Wikidata                                |
+|---------------------------------------------|----------------------------------------|-----------------------------------------|
+| document URI                                | document URI                           |                                         |
+| creation metadata                           | creation metadata                      | Page history?                           |
+| notes                                       |                                        |                                         |
+| person URI                                  | person URI                             | person URI                              |
+| alt identifiers                             | alt identifiers                        | alt identifiers                         |
+| gender                                      | gender                                 | sex or gender                           |
+| pref label                                  |                                        |                                         |
+| alt label                                   | personal name/variant names            | (sometimes in "also known as")          |
+| name(s)                                     |                                        | Names (by language)                     |
+|                                             |                                        | also known as                           |
+|                                             |                                        | Abbreviation entry                      |
+| event --> birth date                        | birth date                             | date of birth                           |
+|                                             |                                        | place of birth                          |
+| event --> death date (typo!)                | death date                             | date of death                           |
+|                                             |                                        | place of death                          |
+|                                             |                                        | manner of death                         |
+|                                             | Associated date (century)              | time period                             |
+| "citizenship" (Hellenic republic!)          | place                                  | citizenship (Classical Athens) (+ deme) |
+| language                                    | language                               | language (spoken/written)               |
+| occupation (note) (tragicus)                | subject code (history of literature),  | Description (by language)               |
+|                                             | profession/occupation                  | occupation                              |
+|                                             |                                        | genre                                   |
+|                                             |                                        | event (conflicts)                       |
+| Bibliographic citations (Works about or by) | Publications (by)                      | Notable works (by)                      |
+|                                             |                                        | Described by source                     |
+|                                             | Relationships (family, editors)        | Relationships (family)                  |
+|                                             |                                        | Image                                   |
+|                                             |                                        | Depicted by                             |
+|                                             |                                        | Different from                          |
