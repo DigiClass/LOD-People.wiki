@@ -1,4 +1,4 @@
-##Minutes of October 30 People WG meeting
+## Minutes of October 30 People WG meeting
 
 ### Group 1: conceptual aligning of sample data
 
@@ -49,6 +49,6 @@
       * Basic skill sets recommended to participate
       * Lists of basic concepts in Wikidata (for Wikidata transformation)
 
-### LP11 meetings
+## LP11 meetings, December 1st-4th 2025
 
 * tba
