@@ -51,7 +51,7 @@
 
 ## LP11 meetings, December 1st-4th 2025
 
-Comparison of **Aeschylus** record between two RDF datasets ([IDREF](https://github.com/DigiClass/LOD-People/blob/main/sample-data/IdRef/086453033.rdf)) and ([GND](https://github.com/DigiClass/LOD-People/blob/main/sample-data/GND/118500856.rdf)) with [Wikidata](https://www.wikidata.org/wiki/Q40939) record:
+Comparison of **Aeschylus** record between two RDF datasets ([IDREF](https://github.com/DigiClass/LOD-People/blob/main/sample-data/IdRef/086453033.rdf)) and ([GND](https://github.com/DigiClass/LOD-People/blob/main/sample-data/GND/118500856.rdf)) with [Wikidata](https://www.wikidata.org/wiki/Q40939) record (compiled by Gabriel Bodard, Jun Ogawa and Burcun Aksahin):
 
 | IDREF                                       | GND                                    | Wikidata                                |
 |---------------------------------------------|----------------------------------------|-----------------------------------------|
